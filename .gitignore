@@ -35,3 +35,8 @@ Praat.app
 .Rdata
 .Rhistory
 .Rproj.user
+
+# externpro
+.env
+_bld*/
+docker-compose.override.yml
