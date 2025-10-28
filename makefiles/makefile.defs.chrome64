@@ -23,4 +23,4 @@ RANLIB = ls
 ICON =
 MAIN_ICON =
 
-INSTALL = install -p praat /usr/local/bin
+INSTALL =
